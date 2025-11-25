@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Image Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>AI Quote Image Generator</h1>
+      <p>Enter your prompt or quote, then generate unlimited images.</p>
+    </header>
+
+    <main class="main">
+      <section class="form-section">
+        <label for="prompt">Prompt / Quote</label>
+        <textarea id="prompt" rows="4" placeholder="Example: “Rise quietly, your strength grows with every gentle step” — soft bokeh lights background, 4K resolution, high detail, clean center composition, soft lighting, depth of field, smooth texture, leave a clean empty space in the center for the quote overlay, gold/black theme"></textarea>
+
+        <button id="generateBtn">Generate Image</button>
+        <p class="hint">Tip: Paste any of your SDXL prompts here and click Generate.</p>
+        <p class="status" id="status"></p>
+      </section>
+
+      <section class="image-section">
+        <div class="image-wrapper" id="imageWrapper">
+          <p class="placeholder">Generated image will appear here.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
